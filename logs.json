@@ -1,29 +1,5 @@
 [
   {
-    "time": "2026-10-17T09:08:07.459Z",
-    "level": "info",
-    "event": "PUBLISHED",
-    "message": "Post c7e927da-21c2-4949-b346-20ab7571306b published successfully.",
-    "postId": "c7e927da-21c2-4949-b346-20ab7571306b",
-    "timezone": "Africa/Nairobi"
-  },
-  {
-    "time": "2026-10-17T12:57:52.124Z",
-    "level": "info",
-    "event": "DELETED",
-    "message": "Deleted posted post 76b92faf-5578-47b8-8699-7225a0800dd2 after 24 hours and associated media file deleted.",
-    "postId": "76b92faf-5578-47b8-8699-7225a0800dd2",
-    "timezone": "Africa/Nairobi"
-  },
-  {
-    "time": "2026-10-17T12:57:52.125Z",
-    "level": "info",
-    "event": "CHECK",
-    "message": "No posts are due.",
-    "postId": null,
-    "timezone": "UTC"
-  },
-  {
     "time": "2026-10-17T16:18:04.066Z",
     "level": "info",
     "event": "LOGIN",
@@ -3998,5 +3974,29 @@
     "message": "No posts are due.",
     "postId": null,
     "timezone": "UTC"
+  },
+  {
+    "time": "2026-11-29T12:39:26.450Z",
+    "level": "info",
+    "event": "LOGIN",
+    "message": "Logged into Bluesky.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-11-29T12:39:26.451Z",
+    "level": "info",
+    "event": "PUBLISH_START",
+    "message": "Publishing post a7dac057-0df0-43e3-8f1d-1d138804bc6d.",
+    "postId": "a7dac057-0df0-43e3-8f1d-1d138804bc6d",
+    "timezone": "Africa/Nairobi"
+  },
+  {
+    "time": "2026-11-29T12:39:26.695Z",
+    "level": "info",
+    "event": "PUBLISHED",
+    "message": "Post a7dac057-0df0-43e3-8f1d-1d138804bc6d published successfully.",
+    "postId": "a7dac057-0df0-43e3-8f1d-1d138804bc6d",
+    "timezone": "Africa/Nairobi"
   }
 ]

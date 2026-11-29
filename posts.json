@@ -27,14 +27,17 @@
     "recurrence": {
       "type": "none"
     },
-    "status": "scheduled",
-    "posted": false,
+    "status": "posted",
+    "posted": true,
     "retryCount": 0,
     "error": null,
     "text": "As your SaaS blog grows, connecting related articles becomes increasingly important.\n\nInLinks helps automate internal linking across your website.\n\nConnect relevant guides, tutorials, feature pages and resources to make your SaaS blog easier to navigate.\n\n#TechnicalSEO #ContentMarketing #IndieHacker",
     "thread": null,
     "media": null,
-    "createdAt": "2026-11-20T12:40:35.926Z"
+    "createdAt": "2026-11-20T12:40:35.926Z",
+    "postedAt": "2026-11-29T12:39:26.695Z",
+    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3haequdgk2i",
+    "cid": "bafyreibappbqvyhpczo6rw5ydohjpwfg2kbc6gmpuskwpjkmjzzi7r5mvu"
   },
   {
     "id": "c05a2723-e17c-4525-a5ac-7aaae0559db4",
