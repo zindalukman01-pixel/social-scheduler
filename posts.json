@@ -27,14 +27,17 @@
     "recurrence": {
       "type": "none"
     },
-    "status": "scheduled",
-    "posted": false,
+    "status": "posted",
+    "posted": true,
     "retryCount": 0,
     "error": null,
     "text": "Reddit discussions, niche forums and online communities can be valuable sources of referral traffic and SaaS discovery.\n\nThe key is participation. Answer questions, share useful resources and become part of the conversation.\n\nDon't link spam these places.\n\n#SEO #OrganicGrowth #SaaS #IndieHacker",
     "thread": null,
     "media": null,
-    "createdAt": "2026-11-20T12:43:19.454Z"
+    "createdAt": "2026-11-20T12:43:19.454Z",
+    "postedAt": "2026-11-30T12:23:11.409Z",
+    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3jpwm6hyf2u",
+    "cid": "bafyreibb5xyoia2xhyr5nqxbvq2xjblhoymtokojni7hiq5xk7tkkpqzvq"
   },
   {
     "id": "f0c459f8-e22e-4261-9287-3ac8d198365e",
