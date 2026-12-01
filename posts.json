@@ -1,8 +1,8 @@
 [
   {
-    "id": "c05a2723-e17c-4525-a5ac-7aaae0559db4",
+    "id": "f0c459f8-e22e-4261-9287-3ac8d198365e",
     "platform": "bluesky",
-    "date": "2026-11-30T12:17:00.000Z",
+    "date": "2026-12-01T12:17:00.000Z",
     "timezone": "Africa/Nairobi",
     "recurrence": {
       "type": "none"
@@ -11,30 +11,13 @@
     "posted": true,
     "retryCount": 0,
     "error": null,
-    "text": "Reddit discussions, niche forums and online communities can be valuable sources of referral traffic and SaaS discovery.\n\nThe key is participation. Answer questions, share useful resources and become part of the conversation.\n\nDon't link spam these places.\n\n#SEO #OrganicGrowth #SaaS #IndieHacker",
-    "thread": null,
-    "media": null,
-    "createdAt": "2026-11-20T12:43:19.454Z",
-    "postedAt": "2026-11-30T12:23:11.409Z",
-    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3jpwm6hyf2u",
-    "cid": "bafyreibb5xyoia2xhyr5nqxbvq2xjblhoymtokojni7hiq5xk7tkkpqzvq"
-  },
-  {
-    "id": "f0c459f8-e22e-4261-9287-3ac8d198365e",
-    "platform": "bluesky",
-    "date": "2026-12-01T12:17:00.000Z",
-    "timezone": "Africa/Nairobi",
-    "recurrence": {
-      "type": "none"
-    },
-    "status": "scheduled",
-    "posted": false,
-    "retryCount": 0,
-    "error": null,
     "text": "Sometimes you need the right partner.\n\nFind another founder serving the same audience with a complementary SaaS product\n\nExchange newsletter mentions, create a joint resource or host a webinar together\n\nBoth SaaS products get exposure to the audience\n\n#SaaS #Partnerships #OrganicGrowth #IndieHacker",
     "thread": null,
     "media": null,
-    "createdAt": "2026-11-20T12:46:57.870Z"
+    "createdAt": "2026-11-20T12:46:57.870Z",
+    "postedAt": "2026-12-01T20:49:39.384Z",
+    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3n4p5v6rq2j",
+    "cid": "bafyreighbbzzwiotnle2m5jcztjk6vjsqx3muhrbn2zknez5c2garcksnu"
   },
   {
     "id": "636914b5-913c-4c42-91b2-3bdb587007b5",
