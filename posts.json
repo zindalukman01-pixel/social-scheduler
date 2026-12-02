@@ -27,14 +27,17 @@
     "recurrence": {
       "type": "none"
     },
-    "status": "scheduled",
-    "posted": false,
+    "status": "posted",
+    "posted": true,
     "retryCount": 0,
     "error": null,
     "text": "What if your next SaaS blog post started with actual search data instead of a random content idea?\n\nObbio AI helps turn Google Search Console opportunities into blog posts and landing pages.\n\nA different approach to deciding what your SaaS blog should publish next.\n\n#AISEO #SaaS #IndieHacker",
     "thread": null,
     "media": null,
-    "createdAt": "2026-11-20T12:48:55.654Z"
+    "createdAt": "2026-11-20T12:48:55.654Z",
+    "postedAt": "2026-12-02T16:38:06.534Z",
+    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3p74boiwe2x",
+    "cid": "bafyreieunnpswbk3zukh3o2dgnwuozjon2sljdygyke3uezezklqm6rdbm"
   },
   {
     "id": "508cdf1e-7efd-4d38-aa37-7d1e09d34485",
@@ -44,14 +47,17 @@
     "recurrence": {
       "type": "none"
     },
-    "status": "scheduled",
-    "posted": false,
+    "status": "posted",
+    "posted": true,
     "retryCount": 0,
     "error": null,
     "text": "What if your next SaaS blog post started with actual search data instead of a random content idea?\n\nObbio AI helps turn Google Search Console opportunities into blog posts and landing pages.\n\nA different approach to deciding what your SaaS blog should publish next.\n\n#AISEO #SaaS #IndieHacker",
     "thread": null,
     "media": null,
-    "createdAt": "2026-11-20T12:49:02.429Z"
+    "createdAt": "2026-11-20T12:49:02.429Z",
+    "postedAt": "2026-12-02T16:38:06.791Z",
+    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3p74bweyc2t",
+    "cid": "bafyreid7jqjsbtwqhfbhmhbif7o2dbntgzb56lkhp74vykdjluihkkdlj4"
   },
   {
     "id": "d2f32799-e461-4b25-b707-51fe5a8a0ac9",
