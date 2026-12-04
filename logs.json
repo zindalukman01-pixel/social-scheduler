@@ -1,37 +1,5 @@
 [
   {
-    "time": "2026-10-18T13:36:03.852Z",
-    "level": "info",
-    "event": "PUBLISH_START",
-    "message": "Publishing post 3dd03ae6-954d-41de-b292-815ae1957dd8.",
-    "postId": "3dd03ae6-954d-41de-b292-815ae1957dd8",
-    "timezone": "Africa/Nairobi"
-  },
-  {
-    "time": "2026-10-18T13:36:05.662Z",
-    "level": "info",
-    "event": "PUBLISHED",
-    "message": "Post 3dd03ae6-954d-41de-b292-815ae1957dd8 published successfully.",
-    "postId": "3dd03ae6-954d-41de-b292-815ae1957dd8",
-    "timezone": "Africa/Nairobi"
-  },
-  {
-    "time": "2026-10-18T16:53:28.430Z",
-    "level": "info",
-    "event": "DELETED",
-    "message": "Deleted posted post 63821dbf-b222-4c76-8c99-9b071dcf09d6 after 24 hours and associated media file deleted.",
-    "postId": "63821dbf-b222-4c76-8c99-9b071dcf09d6",
-    "timezone": "Africa/Nairobi"
-  },
-  {
-    "time": "2026-10-18T16:53:28.431Z",
-    "level": "info",
-    "event": "CHECK",
-    "message": "No posts are due.",
-    "postId": null,
-    "timezone": "UTC"
-  },
-  {
     "time": "2026-10-18T19:13:02.947Z",
     "level": "info",
     "event": "DELETED",
@@ -3998,5 +3966,37 @@
     "message": "No posts are due.",
     "postId": null,
     "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-04T18:49:55.114Z",
+    "level": "info",
+    "event": "DELETED",
+    "message": "Deleted posted post d2f32799-e461-4b25-b707-51fe5a8a0ac9 after 24 hours.",
+    "postId": "d2f32799-e461-4b25-b707-51fe5a8a0ac9",
+    "timezone": "Africa/Nairobi"
+  },
+  {
+    "time": "2026-12-04T18:49:55.524Z",
+    "level": "info",
+    "event": "LOGIN",
+    "message": "Logged into Bluesky.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-04T18:49:55.524Z",
+    "level": "info",
+    "event": "PUBLISH_START",
+    "message": "Publishing post e593288a-5497-4539-9f3f-94930e2911f8.",
+    "postId": "e593288a-5497-4539-9f3f-94930e2911f8",
+    "timezone": "Africa/Nairobi"
+  },
+  {
+    "time": "2026-12-04T18:49:55.568Z",
+    "level": "info",
+    "event": "PUBLISHED",
+    "message": "Post e593288a-5497-4539-9f3f-94930e2911f8 published successfully.",
+    "postId": "e593288a-5497-4539-9f3f-94930e2911f8",
+    "timezone": "Africa/Nairobi"
   }
 ]

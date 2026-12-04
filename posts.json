@@ -1,8 +1,8 @@
 [
   {
-    "id": "d2f32799-e461-4b25-b707-51fe5a8a0ac9",
+    "id": "e593288a-5497-4539-9f3f-94930e2911f8",
     "platform": "bluesky",
-    "date": "2026-12-03T12:17:00.000Z",
+    "date": "2026-12-04T12:17:00.000Z",
     "timezone": "Africa/Nairobi",
     "recurrence": {
       "type": "none"
@@ -11,30 +11,13 @@
     "posted": true,
     "retryCount": 0,
     "error": null,
-    "text": "Some SaaS blog owners avoid linking to other websites because they fear losing visitors or authority\n\nBut linking to useful, relevant sources helps readers explore a topic more deeply.\n\nGood content doesn't have to pretend that other useful websites don't exist.\n\n#SEO #ContentMarketing #IndieHacker",
-    "thread": null,
-    "media": null,
-    "createdAt": "2026-11-20T12:51:05.621Z",
-    "postedAt": "2026-12-03T18:29:44.283Z",
-    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3rvssm6z52v",
-    "cid": "bafyreicwth2273zu672emsdr2mmmvshont4kz3aw7vjgx42cmvfczkc6pq"
-  },
-  {
-    "id": "e593288a-5497-4539-9f3f-94930e2911f8",
-    "platform": "bluesky",
-    "date": "2026-12-04T12:17:00.000Z",
-    "timezone": "Africa/Nairobi",
-    "recurrence": {
-      "type": "none"
-    },
-    "status": "scheduled",
-    "posted": false,
-    "retryCount": 0,
-    "error": null,
     "text": "Your SaaS tool can be discovered through AI answers, not just traditional Google search results.\n\nOtterlyAI tracks brand and competitor mentions and citations across AI-generated answers.\n\nIt's useful for monitoring how your SaaS appears in the AI search landscape.\n\n#AISearch #SEO #SaaS #IndieHacker",
     "thread": null,
     "media": null,
-    "createdAt": "2026-11-20T12:52:40.174Z"
+    "createdAt": "2026-11-20T12:52:40.174Z",
+    "postedAt": "2026-12-04T18:49:55.568Z",
+    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3uhftbbeg2n",
+    "cid": "bafyreicm6lvql2yocjnbhp5p6bra3plaryegx5g2mijnz5ne3akf5lnh44"
   },
   {
     "id": "5f766b7e-cde4-4098-b309-fa77e2518f11",
