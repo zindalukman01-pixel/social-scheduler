@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-10-18T23:36:50.671Z",
-    "level": "info",
-    "event": "DELETED",
-    "message": "Deleted posted post 701cd7be-87e6-40a5-b820-e07c66ca3874 after 24 hours and associated media file deleted.",
-    "postId": "701cd7be-87e6-40a5-b820-e07c66ca3874",
-    "timezone": "Africa/Nairobi"
-  },
-  {
-    "time": "2026-10-18T23:36:50.671Z",
-    "level": "info",
-    "event": "CHECK",
-    "message": "No posts are due.",
-    "postId": null,
-    "timezone": "UTC"
-  },
-  {
     "time": "2026-10-19T01:41:11.010Z",
     "level": "info",
     "event": "LOGIN",
@@ -3998,5 +3982,21 @@
     "message": "Post 5f766b7e-cde4-4098-b309-fa77e2518f11 published successfully.",
     "postId": "5f766b7e-cde4-4098-b309-fa77e2518f11",
     "timezone": "Africa/Nairobi"
+  },
+  {
+    "time": "2026-12-06T00:36:17.823Z",
+    "level": "info",
+    "event": "DELETED",
+    "message": "Deleted posted post e593288a-5497-4539-9f3f-94930e2911f8 after 24 hours.",
+    "postId": "e593288a-5497-4539-9f3f-94930e2911f8",
+    "timezone": "Africa/Nairobi"
+  },
+  {
+    "time": "2026-12-06T00:36:17.823Z",
+    "level": "info",
+    "event": "CHECK",
+    "message": "No posts are due.",
+    "postId": null,
+    "timezone": "UTC"
   }
 ]
