@@ -1,25 +1,5 @@
 [
   {
-    "id": "5f766b7e-cde4-4098-b309-fa77e2518f11",
-    "platform": "bluesky",
-    "date": "2026-12-05T12:17:00.000Z",
-    "timezone": "Africa/Nairobi",
-    "recurrence": {
-      "type": "none"
-    },
-    "status": "posted",
-    "posted": true,
-    "retryCount": 0,
-    "error": null,
-    "text": "200 backlinks in one month and none for the next months isn't  a great growth strategy for your SaaS blog.\n\nFocus on consistently earning genuine recommendations, useful references and relevant mentions.\n\nSustainable SEO is about building credibility over time.\n\n#SEO #LinkBuilding #IndieHacker",
-    "thread": null,
-    "media": null,
-    "createdAt": "2026-11-20T12:58:22.142Z",
-    "postedAt": "2026-12-05T18:41:10.824Z",
-    "uri": "at://did:plc:kvtf5uige6xf7s2txq3mmjho/app.bsky.feed.post/3n3wxf4buro2x",
-    "cid": "bafyreic4ycfwmenrephaurtqsy6hghq4mxsq2ztdkdlbdztgxasorlnx5u"
-  },
-  {
     "id": "84874c61-0946-42d1-bbdd-40b69f04ee41",
     "platform": "bluesky",
     "date": "2026-12-06T12:17:00.000Z",
